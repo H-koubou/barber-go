@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>barber剛（バーバー剛）｜富田林の理容室・バーバー</title>
+<meta name="description" content="大阪・富田林の理容室 barber剛。カット・顔そり・シェービングで、清潔感のある男の身だしなみを。Googleクチコミ★4.7。ご予約はお電話で。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500;600;700&family=Shippori+Mincho:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --espresso:#181210; --panel:#211814; --panel2:#2A1F19;
+  --oxblood:#6A1F22; --oxblood-d:#4A1517; --oxblood-l:#8C2B2E;
+  --cream:#F2E9D8; --cream-d:#E5D8BF; --ink:#1E1713;
+  --brass:#C6A04E; --brass-l:#DCBE78;
+  --navy:#1E3A5F; --poleR:#B23A2E;
+  --steel:#9A8E7E; --line:rgba(242,233,216,.14); --line-d:rgba(30,23,19,.16);
+  --disp:'Anton','Shippori Mincho',serif;
+  --mdisp:'Shippori Mincho',serif;
+  --label:'Oswald',sans-serif;
+  --jp:'Zen Kaku Gothic New','Noto Sans JP',sans-serif;
+  --maxw:1140px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--jp);background:var(--espresso);color:var(--cream);line-height:1.75;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.label{font-family:var(--label);text-transform:uppercase;letter-spacing:.18em}
+/* barber pole signature */
+.pole{height:14px;background:repeating-linear-gradient(115deg,
+  var(--poleR) 0 16px, var(--cream) 16px 30px, var(--navy) 30px 46px, var(--cream) 46px 60px)}
+
+/* demo banner */
+.demobar{background:var(--oxblood);color:var(--cream);font-family:var(--label);font-size:12px;
+  letter-spacing:.06em;text-align:center;padding:8px 16px;line-height:1.5}
+.demobar b{color:var(--brass-l)}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:50;background:rgba(24,18,16,.86);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:13px}
+.brand .pin{width:38px;height:38px;border:1.5px solid var(--brass);border-radius:50%;
+  display:grid;place-items:center;color:var(--brass);font-family:var(--mdisp);font-weight:800;font-size:17px}
+.brand b{font-family:var(--mdisp);font-weight:800;font-size:21px;letter-spacing:.04em;display:block;line-height:1.1}
+.brand small{font-family:var(--label);font-size:10px;color:var(--steel);letter-spacing:.22em}
+.nav{display:flex;align-items:center;gap:28px}
+.nav a.lk{font-size:14px;color:var(--cream-d);transition:color .2s}
+.nav a.lk:hover{color:var(--brass-l)}
+.nav .tel{font-family:var(--label);font-weight:600;font-size:15px;letter-spacing:.04em;
+  border:1px solid var(--brass);color:var(--cream);padding:9px 16px;border-radius:3px;
+  background:rgba(198,160,78,.08);transition:.2s}
+.nav .tel:hover{background:var(--brass);color:var(--espresso)}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--cream);
+  width:44px;height:40px;border-radius:4px;font-size:18px;cursor:pointer}
+
+/* hero */
+.hero{position:relative;padding:80px 0 88px;
+  background:radial-gradient(130% 95% at 18% 0%, #2A1B17 0%, #181210 62%)}
+.hero::before{content:"";position:absolute;inset:0;opacity:.05;pointer-events:none;
+  background:repeating-linear-gradient(0deg,var(--cream) 0 1px,transparent 1px 5px)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.3fr .8fr;gap:46px;align-items:center}
+.eyebrow{font-family:var(--label);font-size:13px;letter-spacing:.2em;color:var(--brass);
+  display:flex;align-items:center;gap:13px;margin-bottom:22px;text-transform:uppercase}
+.eyebrow::before{content:"";width:38px;height:1px;background:var(--brass)}
+.h-title{font-family:var(--disp);font-size:clamp(54px,10vw,116px);line-height:.86;
+  letter-spacing:.01em;color:var(--cream);text-transform:uppercase}
+.h-title .jp{display:block;font-family:var(--mdisp);font-weight:800;
+  font-size:clamp(20px,3.6vw,34px);letter-spacing:.06em;margin-top:16px;color:var(--brass-l)}
+.h-lead{font-family:var(--mdisp);font-weight:600;font-size:clamp(18px,2.2vw,23px);
+  color:var(--cream);margin:26px 0 10px;line-height:1.7}
+.h-sub{font-size:14.5px;color:var(--steel);max-width:42ch}
+.h-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.btn{font-family:var(--label);font-weight:600;font-size:15px;letter-spacing:.05em;border-radius:3px;
+  padding:15px 26px;display:inline-flex;align-items:center;gap:9px;cursor:pointer;border:0;
+  transition:transform .15s,background .2s,color .2s}
+.btn-pri{background:var(--brass);color:var(--espresso)}
+.btn-pri:hover{background:var(--brass-l);transform:translateY(-2px)}
+.btn-gh{background:transparent;color:var(--cream);border:1px solid var(--line)}
+.btn-gh:hover{border-color:var(--brass);color:var(--brass-l)}
+
+/* enamel score badge */
+.badge{justify-self:center;position:relative;width:264px;height:264px;border-radius:50%;
+  background:radial-gradient(circle at 50% 40%, #79262A 0%, var(--oxblood) 55%, var(--oxblood-d) 100%);
+  border:3px solid var(--brass);box-shadow:0 0 0 8px var(--oxblood-d),0 28px 50px -16px rgba(0,0,0,.7);
+  display:grid;place-content:center;text-align:center;color:var(--cream)}
+.badge::before{content:"";position:absolute;inset:14px;border:1px dashed rgba(242,233,216,.4);border-radius:50%}
+.badge .lab{font-family:var(--label);font-size:11px;letter-spacing:.2em;color:var(--brass-l)}
+.badge .big{font-family:var(--disp);font-size:74px;line-height:.95;color:var(--cream);margin:2px 0}
+.badge .st{color:var(--brass-l);letter-spacing:3px;font-size:16px}
+.badge .src{font-family:var(--label);font-size:10.5px;letter-spacing:.08em;color:var(--cream-d);margin-top:7px}
+.ribbon{position:absolute;bottom:-12px;left:50%;transform:translateX(-50%);
+  background:var(--brass);color:var(--espresso);font-family:var(--label);font-weight:700;
+  font-size:11px;letter-spacing:.14em;padding:5px 16px;border-radius:2px;white-space:nowrap}
+
+/* sections */
+.sec{padding:92px 0;position:relative}
+.sec.cream{background:var(--cream);color:var(--ink)}
+.sec.panel{background:var(--panel)}
+.s-head{max-width:760px;margin-bottom:50px}
+.s-ey{font-family:var(--label);font-size:12.5px;letter-spacing:.2em;color:var(--brass);
+  text-transform:uppercase;margin-bottom:14px}
+.sec.cream .s-ey{color:var(--oxblood)}
+.s-title{font-family:var(--mdisp);font-weight:800;font-size:clamp(28px,4.6vw,46px);line-height:1.18;letter-spacing:.02em}
+.s-desc{margin-top:16px;font-size:16px;color:var(--steel)}
+.sec.cream .s-desc{color:#6A5E4E}
+
+/* reasons */
+.reasons{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.rcard{background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:28px 22px;position:relative}
+.sec.cream .rcard{background:#fff;border-color:var(--line-d)}
+.rcard .ic{font-family:var(--mdisp);font-weight:800;color:var(--brass);font-size:30px;margin-bottom:12px}
+.rcard h3{font-family:var(--mdisp);font-weight:700;font-size:18px;margin-bottom:9px}
+.rcard p{font-size:13.5px;color:var(--steel);line-height:1.75}
+.sec.cream .rcard p{color:#6A5E4E}
+
+/* menu price list */
+.menu{border-top:2px solid var(--oxblood)}
+.mrow{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:baseline;
+  padding:20px 6px;border-bottom:1px solid var(--line-d)}
+.mrow .nm{font-family:var(--mdisp);font-weight:700;font-size:19px}
+.mrow .nm small{display:block;font-family:var(--jp);font-weight:400;font-size:13px;color:#7A6E5C;margin-top:3px}
+.mrow .pr{font-family:var(--label);font-weight:600;font-size:20px;color:var(--oxblood);white-space:nowrap}
+.mrow .pr small{font-size:11px;color:#8A7E6C}
+.menu-note{margin-top:18px;font-size:13px;color:#7A6E5C}
+
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.fstep{padding:26px 22px;border-left:1px solid var(--line);position:relative}
+.fstep:first-child{border-left:0}
+.fstep .n{font-family:var(--disp);font-size:50px;color:var(--brass);line-height:1}
+.fstep h4{font-family:var(--mdisp);font-weight:700;font-size:17px;margin:10px 0 7px}
+.fstep p{font-size:13.5px;color:var(--steel)}
+
+/* voices */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.vcard{background:#fff;border:1px solid var(--line-d);border-radius:6px;padding:26px 24px;
+  border-top:3px solid var(--brass)}
+.vcard .st{color:var(--brass);letter-spacing:2px;font-size:15px}
+.vcard p{font-size:14.5px;color:#33291F;margin:12px 0 14px;line-height:1.85}
+.vcard .who{font-family:var(--label);font-size:11.5px;letter-spacing:.06em;color:#8A7E6C}
+
+/* access */
+.access{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.acc-info{padding:40px 36px}
+.acc-info h3{font-family:var(--mdisp);font-weight:800;font-size:24px;margin-bottom:6px}
+.acc-info dl{display:grid;grid-template-columns:84px 1fr;gap:13px 18px;margin-top:20px;font-size:15px}
+.acc-info dt{font-family:var(--label);font-size:12px;letter-spacing:.1em;color:var(--brass);padding-top:3px}
+.acc-info dd{color:var(--cream-d)}
+.acc-map{background:var(--panel2);min-height:330px;display:grid;place-content:center;text-align:center;
+  font-family:var(--label);font-size:13px;color:var(--steel);border-left:1px solid var(--line);padding:24px;letter-spacing:.05em}
+.acc-map a{color:var(--brass-l);text-decoration:underline;text-underline-offset:3px}
+
+/* cta band */
+.ctaband{background:var(--oxblood);position:relative}
+.ctaband .wrap{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;padding:52px 24px}
+.ctaband h2{font-family:var(--mdisp);font-weight:800;font-size:clamp(25px,3.6vw,38px);color:var(--cream);line-height:1.3}
+.ctaband .tel-lg{font-family:var(--disp);font-size:clamp(30px,4.4vw,46px);color:var(--cream);letter-spacing:.02em}
+.ctaband .tel-lg small{display:block;font-family:var(--label);font-size:12px;letter-spacing:.08em;color:var(--brass-l)}
+
+/* form */
+.form{max-width:660px;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:36px}
+.fg{margin-bottom:18px}
+.fg label{display:block;font-size:13.5px;margin-bottom:7px;color:var(--cream-d)}
+.fg label .req{font-family:var(--label);font-size:10px;color:var(--brass-l)}
+.fg input,.fg select,.fg textarea{width:100%;background:var(--espresso);border:1px solid var(--line);
+  border-radius:4px;padding:13px 14px;color:var(--cream);font-family:var(--jp);font-size:15px}
+.fg input:focus,.fg select:focus,.fg textarea:focus{outline:2px solid var(--brass);border-color:transparent}
+.fg2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.formnote{font-family:var(--label);font-size:12px;letter-spacing:.04em;color:var(--steel);margin-top:10px}
+
+/* footer */
+.ft{background:#120D0B;padding:52px 0 28px;border-top:1px solid var(--line)}
+.ft .wrap{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:30px}
+.ft h5{font-family:var(--mdisp);font-weight:800;font-size:19px;margin-bottom:8px}
+.ft p,.ft a{font-size:13.5px;color:var(--steel);line-height:1.9}
+.ft a:hover{color:var(--brass-l)}
+.ft .cap{grid-column:1/-1;border-top:1px solid var(--line);margin-top:24px;padding-top:18px;
+  font-family:var(--label);font-size:11px;letter-spacing:.03em;color:#6A5E4E;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.ft .cap b{color:var(--brass)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:880px){
+  .nav .lk{display:none}
+  .burger{display:block}
+  .nav{gap:12px}
+  .nav .tel{padding:9px 12px;font-size:13.5px}
+  .hero .wrap{grid-template-columns:1fr;gap:44px}
+  .badge{justify-self:start}
+  .reasons{grid-template-columns:1fr 1fr}
+  .flow{grid-template-columns:1fr 1fr}
+  .voices{grid-template-columns:1fr}
+  .access{grid-template-columns:1fr}
+  .acc-map{border-left:0;border-top:1px solid var(--line)}
+  .ft .wrap{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){
+  .reasons,.flow,.fg2,.ft .wrap{grid-template-columns:1fr}
+  .brand small{display:none}
+  .hero{padding:52px 0 64px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+
+<div class="demobar">◢ <b>DEMO / コンセプト提案</b> ─ barber剛様向けに作成したウェブサイト案です（内容・料金は仮置き）</div>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="pin">剛</span>
+      <span><b>barber剛</b><small>BARBER GO ・ TONDABAYASHI</small></span>
+    </a>
+    <nav class="nav">
+      <a class="lk" href="#reasons">選ばれる理由</a>
+      <a class="lk" href="#menu">メニュー</a>
+      <a class="lk" href="#flow">ご利用の流れ</a>
+      <a class="lk" href="#access">アクセス</a>
+      <a class="tel" href="tel:0721232066">☎ 0721-23-2066</a>
+    </nav>
+    <button class="burger" aria-label="メニュー" onclick="document.querySelectorAll('.nav .lk').forEach(e=>e.style.display=e.style.display==='block'?'':'block')">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">富田林の理容室 ・ Since the chair</p>
+      <h1 class="h-title">BARBER<br>剛<span class="jp">整える、という贅沢。</span></h1>
+      <p class="h-lead">カット、顔そり、シェービング。<br>鏡の前の15分で、明日の自分が変わる。</p>
+      <p class="h-sub">熱いタオルと一枚刃。昔ながらの理容を、いまの清潔感で。富田林・若松町の小さな名店。</p>
+      <div class="h-cta">
+        <a class="btn btn-pri" href="#reserve">予約・お問い合わせ →</a>
+        <a class="btn btn-gh" href="tel:0721232066">☎ 0721-23-2066</a>
+      </div>
+    </div>
+    <div class="badge rv">
+      <div>
+        <p class="lab">Google Reviews</p>
+        <p class="big">4.7</p>
+        <p class="st">★★★★★</p>
+        <p class="src">口コミ 54件の評価</p>
+      </div>
+      <span class="ribbon">地元で選ばれる理容室</span>
+    </div>
+  </div>
+</section>
+<div class="pole"></div>
+
+<!-- REASONS -->
+<section class="sec panel" id="reasons">
+  <div class="wrap">
+    <div class="s-head rv">
+      <p class="s-ey">Why barber剛</p>
+      <h2 class="s-title">通うほどに、<br>ちょうどよくなる。</h2>
+      <p class="s-desc">派手さより、清潔感と居心地。だから長く通うお客様が多い理容室です。</p>
+    </div>
+    <div class="reasons">
+      <div class="rcard rv"><div class="ic">壱</div><h3>クチコミ★4.7</h3><p>54件の評価で平均★4.7。「丁寧」「仕上がりが長持ち」と地元の支持を集めています。</p></div>
+      <div class="rcard rv"><div class="ic">弐</div><h3>熱タオル＆顔そり</h3><p>理容店だからできる本格シェービング。スッキリと肌当たりよく整えます。</p></div>
+      <div class="rcard rv"><div class="ic">参</div><h3>骨格に合わせる</h3><p>流行を載せつつ、毎朝セットしやすい"再現できる髪型"に仕上げます。</p></div>
+      <div class="rcard rv"><div class="ic">肆</div><h3>通いやすい一席</h3><p>若松町の落ち着いた空間。お子様から年配の方まで、気軽に立ち寄れます。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="sec cream" id="menu">
+  <div class="wrap">
+    <div class="s-head rv">
+      <p class="s-ey">Menu / 料金</p>
+      <h2 class="s-title">男の身だしなみ、ひと通り。</h2>
+      <p class="s-desc">下記は料金の目安（例）です。仕上がりのご希望に合わせてご相談ください。</p>
+    </div>
+    <div class="menu rv">
+      <div class="mrow"><span class="nm">カット<small>シャンプー・ブロー込み</small></span><span class="pr">¥3,800<small>〜</small></span></div>
+      <div class="mrow"><span class="nm">カット＋顔そり<small>熱タオル・スキンケア込み</small></span><span class="pr">¥4,800<small>〜</small></span></div>
+      <div class="mrow"><span class="nm">シェービング（顔そり単品）<small>眉・うなじ含む</small></span><span class="pr">¥2,500<small>〜</small></span></div>
+      <div class="mrow"><span class="nm">白髪染め・カラー<small>カットと同時施術</small></span><span class="pr">¥3,500<small>〜</small></span></div>
+      <div class="mrow"><span class="nm">こどもカット<small>小学生以下</small></span><span class="pr">¥2,200<small>〜</small></span></div>
+      <div class="mrow"><span class="nm">シニアカット<small>ゆっくり丁寧に</small></span><span class="pr">¥3,300<small>〜</small></span></div>
+    </div>
+    <p class="menu-note">※価格は税込の目安です。本番サイトでは実際の料金に差し替えます。</p>
+  </div>
+</section>
+
+<!-- FLOW -->
+<section class="sec" id="flow">
+  <div class="wrap">
+    <div class="s-head rv">
+      <p class="s-ey">Flow / ご利用の流れ</p>
+      <h2 class="s-title">ご来店から、4ステップ。</h2>
+    </div>
+    <div class="flow rv">
+      <div class="fstep"><div class="n">1</div><h4>ご予約</h4><p>お電話かフォームで。ご希望の日時とメニューをお知らせください。</p></div>
+      <div class="fstep"><div class="n">2</div><h4>カウンセリング</h4><p>髪質・骨格・お悩みを確認し、仕上がりイメージをすり合わせ。</p></div>
+      <div class="fstep"><div class="n">3</div><h4>施術</h4><p>カット・顔そり・シェービング。熱タオルでリラックスしながら。</p></div>
+      <div class="fstep"><div class="n">4</div><h4>仕上げ・次回</h4><p>セットのコツをお伝えして完成。次回の目安もご案内します。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- VOICES -->
+<section class="sec cream">
+  <div class="wrap">
+    <div class="s-head rv">
+      <p class="s-ey">Reviews / お客様の声</p>
+      <h2 class="s-title">★4.7を支える、常連の声。</h2>
+      <p class="s-desc">Googleクチコミの傾向をもとにした代表的なお声です。</p>
+    </div>
+    <div class="voices">
+      <div class="vcard rv"><p class="st">★★★★★</p><p>「顔そりが本当に気持ちいい。終わったあとの肌のスッキリ感が違います。」</p><p class="who">富田林市 ／ 40代</p></div>
+      <div class="vcard rv"><p class="st">★★★★★</p><p>「無理な提案がなく、毎回ちょうどいい長さに。家でもセットしやすいです。」</p><p class="who">富田林市 ／ 30代</p></div>
+      <div class="vcard rv"><p class="st">★★★★★</p><p>「父子で通っています。子どもにも優しく対応してくれて助かっています。」</p><p class="who">河南町 ／ 30代</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ACCESS -->
+<section class="sec panel" id="access">
+  <div class="wrap">
+    <div class="s-head rv">
+      <p class="s-ey">Access / 店舗案内</p>
+      <h2 class="s-title">若松町の、いつもの椅子へ。</h2>
+    </div>
+    <div class="access rv">
+      <div class="acc-info">
+        <h3>barber剛</h3>
+        <dl>
+          <dt>住所</dt><dd>〒584-0024<br>大阪府富田林市若松町2-1-17 山際ビル1F</dd>
+          <dt>電話</dt><dd><a href="tel:0721232066" style="color:var(--brass-l)">0721-23-2066</a></dd>
+          <dt>営業</dt><dd>9:00–19:00 ／ 月曜定休<br><span style="color:var(--steel);font-size:13px">※デモ表記</span></dd>
+          <dt>予約</dt><dd>お電話・フォーム（当日も空きがあれば歓迎）</dd>
+        </dl>
+      </div>
+      <div class="acc-map">
+        <div>
+          ✂<br><br>GOOGLE マップで見る<br>
+          <a href="https://www.google.com/maps/search/?api=1&query=barber%E5%89%9B+%E5%AF%8C%E7%94%B0%E6%9E%97" target="_blank" rel="noopener">barber剛（富田林市若松町）→</a>
+          <br><br><span style="color:#6A5E4E">※本番では地図を埋め込み</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="ctaband">
+  <div class="wrap">
+    <h2>そろそろ、整えに行こう。</h2>
+    <div style="text-align:right">
+      <a class="tel-lg" href="tel:0721232066">0721-23-2066<small>受付 9:00–19:00 ／ 月曜定休</small></a>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section class="sec" id="reserve">
+  <div class="wrap">
+    <div class="s-head rv">
+      <p class="s-ey">Reserve / ご予約・お問い合わせ</p>
+      <h2 class="s-title">ご予約は、かんたんに。</h2>
+      <p class="s-desc">ご希望の日時とメニューをお書きください。折り返しご連絡します。</p>
+    </div>
+    <form class="form rv" onsubmit="return false">
+      <div class="fg2">
+        <div class="fg"><label>お名前 <span class="req">必須</span></label><input type="text" placeholder="山田 太郎"></div>
+        <div class="fg"><label>電話番号 <span class="req">必須</span></label><input type="tel" placeholder="090-0000-0000"></div>
+      </div>
+      <div class="fg2">
+        <div class="fg"><label>ご希望メニュー</label>
+          <select><option>カット</option><option>カット＋顔そり</option><option>シェービング（顔そり単品）</option><option>白髪染め・カラー</option><option>こどもカット</option><option>その他</option></select>
+        </div>
+        <div class="fg"><label>ご希望日時（任意）</label><input type="text" placeholder="例：土曜の午前 など"></div>
+      </div>
+      <div class="fg"><label>ご要望（任意）</label><textarea rows="4" placeholder="例：短めスッキリ／いつもの感じで など"></textarea></div>
+      <button type="button" class="btn btn-pri" onclick="this.textContent='✓ 送信されました（デモ）';this.disabled=true">この内容で予約を依頼する →</button>
+      <p class="formnote">※これはデモ用フォームです。本番ではメール／LINE通知に接続します。</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div>
+      <h5>barber剛</h5>
+      <p>大阪・富田林 若松町の理容室。カット・顔そり・シェービングで、清潔感のある男の身だしなみを。世代を超えて通える一席。</p>
+    </div>
+    <div>
+      <h5 style="font-size:14px">メニュー</h5>
+      <p><a href="#reasons">選ばれる理由</a><br><a href="#menu">メニュー・料金</a><br><a href="#flow">ご利用の流れ</a><br><a href="#access">アクセス</a></p>
+    </div>
+    <div>
+      <h5 style="font-size:14px">お問い合わせ</h5>
+      <p><a href="tel:0721232066" class="label">☎ 0721-23-2066</a><br>〒584-0024<br>富田林市若松町2-1-17 山際ビル1F</p>
+    </div>
+    <div class="cap">
+      <span>© barber剛 ／ Googleクチコミ ★4.7（54件）</span>
+      <span><b>※ 本ページは制作会社が作成したコンセプト提案デモ</b>です。料金・営業時間・お客様の声は仮置きで、実際の内容と異なる場合があります。</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.14});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
